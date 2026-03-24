@@ -1,0 +1,65 @@
+# =============================================================
+# .gitignore para projeto PySpark
+# =============================================================
+
+# --- Ambiente Virtual Python ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Cache do Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# --- Arquivos de distribuição ---
+build/
+dist/
+*.egg-info/
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Spark e dados gerados ---
+spark-warehouse/
+derby.log
+metastore_db/
+
+# --- Dados de saída gerados (não versionar resultados) ---
+output/
+data/output/
+*.parquet
+*.delta
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Variáveis de ambiente ---
+.env
+.env.local
+.env.*.local
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+
+# --- Windows ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Arquivos temporários ---
+*.tmp
+*.temp
+*.bak

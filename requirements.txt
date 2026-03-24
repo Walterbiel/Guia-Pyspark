@@ -1,0 +1,27 @@
+# =============================================================
+# requirements.txt — Dependências do projeto PySpark
+# =============================================================
+
+# PySpark — Framework principal de processamento distribuído
+pyspark==3.5.1
+
+# Delta Lake — Formato de tabela transacional (ACID) para Spark
+delta-spark==3.1.0
+
+# Jupyter — Interface interativa para notebooks
+jupyter==1.0.0
+notebook==7.1.0
+ipykernel==6.29.0
+
+# Pandas — Utilizado para comparações e conversões de DataFrame
+pandas==2.2.0
+
+# PyArrow — Backend para leitura/escrita de Parquet
+pyarrow==15.0.0
+
+# Faker — Geração de dados fictícios para exemplos
+Faker==24.0.0
+
+# Matplotlib e Seaborn — Visualizações nos notebooks de análise
+matplotlib==3.8.0
+seaborn==0.13.0

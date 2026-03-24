@@ -1,0 +1,11 @@
+id_produto,nome_produto,categoria,preco,estoque,fornecedor
+201,Notebook Dell Inspiron,Eletrônicos,150.00,50,Dell
+202,Mouse sem fio Logitech,Periféricos,89.90,200,Logitech
+203,Cabo HDMI 2m,Acessórios,45.00,500,Multilaser
+204,Monitor 24 Samsung,Eletrônicos,299.90,30,Samsung
+205,Teclado Mecânico Redragon,Periféricos,79.90,150,Redragon
+206,SSD 480GB Kingston,Armazenamento,499.90,80,Kingston
+207,Webcam Full HD Logitech,Periféricos,199.90,100,Logitech
+208,Hub USB 4 portas,Acessórios,59.90,300,Multilaser
+209,Headset Gamer HyperX,Periféricos,349.90,60,HyperX
+210,Mousepad XL Redragon,Acessórios,129.90,250,Redragon
